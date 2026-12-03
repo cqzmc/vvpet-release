@@ -35,7 +35,21 @@ vvPet is a Windows desktop AI office pet. It combines a **resident pet, Agent wo
 
 vvPet combines a quiet desktop companion with an executable Agent workbench: use quick chat and reminders by the pet, or open a trusted workspace and actually finish the documents and code.
 
-## Recent Highlights · v0.1.44
+## Recent Highlights · v0.1.46
+
+- **Offline extensions**: select capabilities in the sidebar and set up missing components in one click, with individual retries for failures.
+- **File transfer**: see download results in the panel and Dynamic Island, and click a downloaded filename to open its folder.
+- **Recording minutes**: read formatted headings, lists, and tables at the chat font size.
+
+### v0.1.45
+
+- **Search model is separate**: Settings → Models adds a Search model panel for a Baidu Qianfan Bearer key, independent of the chat model.
+- **Companion search prefers Qianfan**: order is Qianfan → DeepSeek → MiniMax; multi-day weather falls back to web search when Seniverse fails.
+- **Tighter + menu**: type matches the Smart approval control, fewer rows by default with More + scroll when needed.
+- **Cleaner companion replies**: strip label echoes and planning drafts so reasoning text is less likely to show as the answer.
+- **Mail UI split**: message card and body extraction move into dedicated modules for preview and decisions.
+
+### v0.1.44
 
 - **Single instance**: opening the app again focuses the running windows instead of starting a second copy.
 - **Today lives in the chat dock**: the separate Today rail page is gone; todos, briefs and focus sit in the dock, with date and time pickers for todos.
