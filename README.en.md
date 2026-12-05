@@ -35,7 +35,17 @@ vvPet is a Windows desktop AI office pet. It combines a **resident pet, Agent wo
 
 vvPet combines a quiet desktop companion with an executable Agent workbench: use quick chat and reminders by the pet, or open a trusted workspace and actually finish the documents and code.
 
-## Recent Highlights · v0.1.46
+## Recent Highlights · v0.1.47
+
+- **Drop a file, get suggested actions**: merge or compare multiple spreadsheets, clean or summarise a single one, OCR images, transcribe audio and video, extract text from PDF / Word / PPT.
+- **Act on downloaded files**: the card gains "Send to chat" and "Smart process", matching an office skill to the file type.
+- **Mail straight into the chat**: "Bring into chat" and "Draft a reply" in the preview carry over the subject, sender and a body summary.
+- **Minutes become todos**: todos found in meeting minutes can be ticked and added to today's list in one click.
+- **Better model management**: newest first, retired models filtered out, per-model delete, and a probe for local Ollama / LM Studio; a quick-connect guide appears when no model is configured.
+- **Extensions prepare while idle**: semantic search, the Python runtime and offline OCR are prepared silently after about three idle minutes. On by default; switch it off in the extensions panel.
+- **A more measured companion**: the pet and Dynamic Island vary their lines by time of day, weather and todo load, and limit how often they interrupt; interaction modes are now just Office and Companion.
+
+### v0.1.46
 
 - **Offline extensions**: select capabilities in the sidebar and set up missing components in one click, with individual retries for failures.
 - **File transfer**: see download results in the panel and Dynamic Island, and click a downloaded filename to open its folder.
