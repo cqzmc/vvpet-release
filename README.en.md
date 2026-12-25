@@ -35,7 +35,15 @@ vvPet is a Windows desktop AI office pet. It combines a **resident pet, Agent wo
 
 vvPet combines a quiet desktop companion with an executable Agent workbench: use quick chat and reminders by the pet, or open a trusted workspace and actually finish the documents and code.
 
-## Recent Highlights · v0.1.47
+## Recent Highlights · v0.1.48
+
+- **Workspace integrated into chat (Project-as-Conversation)**: collapsible project session tree on the left (collapsed by default, right inspector open by default) with one-click folder toggle, "More" folding for long project lists, and a `···` project menu (blur-to-save display rename, pin, view files, reveal in Explorer, clear project history, remove project).
+- **Side-by-side files, deliverables card & chat timeline**: the right dock adds **Files** and **Changes**; assistant outputs render a **Deliverables** card (one-click Open File / Open Folder) plus inline `+added -removed` change cards, and inline local paths in Markdown replies support hover highlight and left/right-click open; a dynamic left-edge timeline minimap lets you hover-preview turns and jump straight to any message; daily briefs stay strictly isolated in General Chat.
+- **`@` skill shortcut & global skill package execution**: type `@` to insert inline highlighted skill chips; paste a path, drag-and-drop, or upload `.zip` skill packages (`SKILL.md` or `skill.json` + `run.py`, no `local_` prefix required) straight into `private-skills` with custom display names/descriptions; Agent limits expand to 32 rounds / 96 calls / 10 min with `"always"` approval by default for reliable end-to-end skill runs.
+- **Dynamic model capabilities, reasoning slider & context ring**: context window selection merges into the context ring popover, and reasoning intensity moves into the model menu as a tactile ocean-mint gradient slider backed by live `GET /models` capability metadata—removing the opaque "Default" stop and defaulting each model to its lowest active thinking tier.
+- **Voice dictation, capture Q&A & composer polish**: customizable global voice shortcut (`Alt` by default), screenshot Q&A panel with image/OCR modes, structured task drafts, compact two-level `+` flyout, and an auto-growing composer with flush multi-line alignment.
+
+### v0.1.47
 
 - **Drop a file, get suggested actions**: merge or compare multiple spreadsheets, clean or summarise a single one, OCR images, transcribe audio and video, extract text from PDF / Word / PPT.
 - **Act on downloaded files**: the card gains "Send to chat" and "Smart process", matching an office skill to the file type.
@@ -164,7 +172,7 @@ See [release notes](CHANGELOG.md).
 | 💞 Companion assistant | Editable character settings (name, personality, speaking style, interests and example dialogue), three personality presets, reply language and conversation style, manageable memories and voice playback, on-demand web lookup with sources |
 | 🤖 Agent assistant | Three approval levels, model connections, enterprise gateway, bounded tools, step budget, task history and explicit resume; `AGENT.md` assistant rules are injected as a system rule on every chat |
 | 🔎 Agent office tools | Read the local knowledge base (FTS5 + BGE mix), query Outlook and QQ/163 mail, read the calendar, list to-dos and meeting records, read meeting transcripts, take screenshot OCR context, query and control the Pomodoro; only "add Pomodoro to-do" writes |
-| 📂 Workspace | Browse, create, rename, delete, preview, and edit text inside authorized folders; hand work to the Agent |
+| 📂 Projects & Skills | Left project tree binds multi-turn conversations to trusted folders, right dock handles files and diffs/revert side-by-side; `@` triggers built-in and private `.zip` skill packages, with global search across all trusted directories |
 | 🧑‍💻 Code and document execution | Exact text patches, verified writes, bounded Python/Node/npm/Cargo/Git runs, real exit codes |
 | 🎙️ Recording workbench | Audio and screen recording, shared timer and level bar, offline transcription, generated minutes, MP4 conversion and subtitles; the bar and editor live inside the main window |
 | 🧠 Local LLM | Local GGUF / llama.cpp runtime and model management for offline and privacy-first workflows |
